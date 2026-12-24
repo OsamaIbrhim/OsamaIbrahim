@@ -2,7 +2,12 @@ import BlockFrame from './BlockFrame';
 import Claim from './Claim';
 import Reveal from './Reveal';
 import { DEGREE, PROFILE } from '../data/profile';
-import portrait from '../assets/images/osama.webp';
+import portrait from '../assets/images/osama.jpg';
+
+const VERSE = {
+  lines: ['أنا البحرُ في أحشائه الدُّرُّ كامنٌ', 'فهل ساءلوا الغوّاصَ عن صدفاتي؟'],
+  translation: 'I am the sea, and pearls lie hidden in its depths. Did they ever ask the diver about my shells?',
+};
 
 const FACTS = [
   ['Role', `${PROFILE.role}, ${PROFILE.discipline.toLowerCase()}`],
@@ -30,8 +35,8 @@ export default function About() {
             <img
               src={portrait}
               alt="Portrait of Osama Ibrahim by the sea"
-              width={600}
-              height={720}
+              width={960}
+              height={960}
               loading="lazy"
               decoding="async"
               data-parallax="0.12"
@@ -39,11 +44,18 @@ export default function About() {
             />
             <div className="pointer-events-none absolute inset-0 ring-1 ring-inset ring-line" />
           </div>
-          <figcaption className="mt-3 flex justify-between font-mono text-[11px] text-muted">
-            <span>fig. 01 — by the Mediterranean</span>
-            <span lang="ar" dir="rtl" className="font-arabic text-[17px] font-bold text-accent">
-              {PROFILE.nameAr}
-            </span>
+          <figcaption className="mt-6">
+            <blockquote lang="ar" dir="rtl" className="font-arabic text-[clamp(1.25rem,1.75vw,1.6rem)] font-bold leading-[1.75] text-accent">
+              {VERSE.lines.map((line, i) => (
+                <span key={line} className={`block ${i ? 'text-end' : ''}`}>
+                  {line}
+                </span>
+              ))}
+            </blockquote>
+            <p className="mt-4 font-mono text-[11px] leading-relaxed text-muted">
+              “{VERSE.translation}”{' '}
+              <span className="whitespace-nowrap text-text">Hafez Ibrahim</span>
+            </p>
           </figcaption>
         </figure>
 
