@@ -3,7 +3,7 @@ Fonts in this folder under the SIL Open Font License, Version 1.1:
 GeistMono-latin.woff2, GeistMono-symbols2.woff2
 Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font)
 
-ArefRuqaa-Bold-name.woff2 (subset to the glyphs of one name)
+ArefRuqaa-Bold-subset.woff2 (subset to the Arabic text on the site)
 Copyright 2015-2021 The Aref Ruqaa Project Authors (https://github.com/alif-type/aref-ruqaa),
 with Reserved Font Name EURM10.
 

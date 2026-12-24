@@ -5,7 +5,7 @@
 /* Self-hosted fonts (public/fonts), only the faces the page uses.
    Zodiak and Ranade: official Fontshare files, unmodified (ITF FFL allows
    self-hosting but not subsetting). Geist Mono: OFL, variable, latin + the
-   box-drawing range. Aref Ruqaa: OFL, subset to the glyphs of the Arabic name. */
+   box-drawing range. Aref Ruqaa: OFL, subset to the Arabic name and the verse in About. */
 @font-face {
   font-family: 'Zodiak';
   src: url('/fonts/Zodiak-Regular.woff2') format('woff2');
@@ -50,7 +50,7 @@
 }
 @font-face {
   font-family: 'Aref Ruqaa';
-  src: url('/fonts/ArefRuqaa-Bold-name.woff2') format('woff2');
+  src: url('/fonts/ArefRuqaa-Bold-subset.woff2') format('woff2');
   font-weight: 700;
   font-display: swap;
 }
